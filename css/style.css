@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B0B0C !important;
+    color: #D8D4D1;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.encabezado {
+    padding: 20px;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.encabezado a img {
+    height: 50px;
+    transition: 0.1s ease-in-out;
+}
+
+.encabezado a img:hover {
+    transform: rotate(180deg);
+}
+
+.Especial {
+    color: transparent !important;
+    background: linear-gradient(to right, #ff0033, #c91133, #D8D4D1);
+    background-clip: text;
+    font-size: 20px !important;
+    transition: 0.2s ease-in-out;
+}
+
+.Especial:hover {
+    font-size: 22px !important;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
+
+.menu a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #D8D4D1;
+    font-family: sans-serif;
+    transition: 0.3s ease-in-out;
+}
+
+.menu a:hover {
+    font-size: 20px;
+    color: #8C0F26;
+}
+
+.carousel-inner img {
+    height: 100vh;
+    width: 100%;
+
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+}
+
+.Tarjetas {
+    margin: 30px;
+    width: 350px;
+    height: 500px;
+    align-items: center;
+    background-color: #201F1D;
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.Tarjetas:hover {
+    background-color: #8C0F26;
+    transform: scale(1.05);
+}
+
+.Tarjetas:hover .Tarjeta-Titulo img {
+    transition: 0, 3s ease-in-out;
+    border-left: 5px solid #8C0F26;
+}
+
+.Tarjetas:hover .Tarjeta-Titulo {
+    color: #8C0F26 !important;
+    transition: 0, 3s ease-in-out;
+    background-color: #D8D4D1;
+}
+
+.Tarjetas:hover .Precio {
+    transition: 0, 3s ease-in-out;
+    background-color: #D8D4D1;
+    color: #8C0F26;
+}
+
+.Tarjetas:hover .Tarjeta-Titulo h1 {
+    color: #8C0F26;
+    transition: 0, 3s ease-in-out;
+}
+
+.Tarjetas:hover .Tarjeta-Texto {
+    transition: 0, 3s ease-in-out;
+    background-color: #D8D4D1;
+    color: #0B0B0C;
+}
+
+.Tarjeta-Titulo {
+    display: flex;
+    line-height: 25px;
+    background-color: #0B0B0C;
+    border-radius: 15px;
+}
+
+.Tarjeta-Titulo h1 {
+    color: transparent;
+    background: linear-gradient(to top, #8C0F26, #8C0F26, #D8D4D1);
+    background-clip: text;
+    text-align: center;
+    margin: auto 3px;
+    font-size: 20px;
+    text-decoration: bold;
+}
+
+.Tarjeta-Texto {
+    margin-top: 15px;
+    background-color: #0B0B0C;
+    border-radius: 15px;
+    height: 50%;
+}
+
+.Precio {
+    display: flex;
+    background-color: #0B0B0C;
+    border-radius: 15px;
+    padding: 4px;
+    width: 100%;
+    justify-content: space-between;
+    color: rgb(29, 143, 29);
+    margin-top: 15px;
+}
+
+.Tarjeta-Texto p {
+    width: 100%;
+    margin: 0px auto;
+    padding: 10px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.Tarjeta-Titulo img {
+    border-left: 5px solid #201F1D;
+    height: 175px;
+    padding: 10px;
+}
+
+main {
+    margin: 85px 0px;
+}
+
+.Formulario-Tarjetas {
+    background-color: #201F1D;
+    padding: 10px;
+    text-align: center;
+    width: 300px;
+    border-radius: 15px;
+    margin: auto;
+}
+
+.Formulario-Tarjetas label {
+    margin-right: 30px;
+    color: #8C0F26;
+    background-clip: text;
+
+}
+
+.Formulario-Tarjetas input {
+    border-radius: 10px;
+}
+
+.Formulario-Tarjetas div {
+    background-color: #0B0B0C;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.info {
+    color: transparent;
+    background: linear-gradient(to top, #D8D4D1,#ff0033,#ff0033);
+    background-clip: text;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.menuFooter {
+    width: 30%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.menuFooter a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #D8D4D1;
+    font-family: sans-serif;
+    transition: 0.3s ease-in-out;
+}
+
+.menuFooter a:hover {
+    font-size: 20px;
+    color: #8C0F26;
+}
+
+.info img {
+    object-fit: cover;
+    height: 100px;
+    width: 100px;
+}
+
+.info p {
+    line-height: 25px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.redes {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #201F1D;
+    padding: 15px;
+    margin: 0px 10px;
+    border-radius: 15px;
+}
+
+.redes a:hover {
+    transform: scale(1.1);
+    transition: 0.3s ease-in-out;
+}
+
+.redes img {
+    width: 50px;
+    height: 50px;
+}
+
+
+@media (max-width: 750px) {
+    .encabezado {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+
+    .encabezado img {
+        height: 100px;
+        margin: 5px auto;
+    }
+
+    .menu {
+        flex-direction: flex;
+        margin: 10px auto;
+    }
+
+    .menu a {
+        margin: 0px 20px;
+        font-size: 20px;
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info p {
+        font-size: 18px;
+        line-height: 50px;
+    }
+
+    .redes {
+        text-align: center;
+        width: 10%;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .redes img {
+        height: 50px;
+        width: 50px;
+    }
+}
+
+.TarjetaInformativa {
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    height: 400px;
+    width: 700px;
+    background-color: #201F1D;
+    border-radius: 15px;
+}
+
+.TarjetaInformativa div {
+    width: 68%;
+    text-align: center;
+    color: transparent;
+    background: linear-gradient(to bottom, #ff0033, #ff0033, #D8D4D1);
+    background-clip: text;
+    border-left: 5px solid #0B0B0C;
+    display: flex;
+    flex-direction: column;
+}
+
+.TarjetaInformativa h1 {
+    padding: 15px;
+    border-bottom: 5px solid #0B0B0C;
+}
+
+.TarjetaInformativa p {
+    font-size: 20px;
+    padding: 15px;
+}
+
+.Galeria {
+    border-radius: 15px 0px 0px 15px;
+    background-image: url('../src/Fondos/Fondo1.jpg');
+    background-position: auto;
+    background-repeat: no-repeat;
+    background-size: 235px;
+    border: 5px solid #201F1D;
+    width: 32%;
+    animation: galeria 45s ease-in-out infinite;
+}
+
+@keyframes galeria {
+
+    0%,
+    10% {
+        background-image: url('../src/Fondos/Fondo1.jpg');
+    }
+
+    10%,
+    20% {
+        background-image: url('../src/Fondos/Fondo2.jpg');
+    }
+
+    20%,
+    30% {
+        background-image: url('../src/Fondos/Fondo3.jpg');
+    }
+
+    30%,
+    40% {
+        background-image: url('../src/Fondos/Fondo4.jpg');
+    }
+
+    40%,
+    50% {
+        background-image: url('../src/Fondos/Fondo5.jpg');
+    }
+
+    50%,
+    60% {
+        background-image: url('../src/Fondos/Fondo6.jpg');
+    }
+
+    70%,
+    80% {
+        background-image: url('../src/Fondos/Fondo7.jpg');
+    }
+
+    80%,
+    90% {
+        background-image: url('../src/Fondos/Fondo8.jpg');
+    }
+
+    90%,
+    100% {
+        background-image: url('../src/Fondos/Fondo1.jpg');
+    }
+}
