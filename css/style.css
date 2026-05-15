@@ -22,6 +22,7 @@ body {
 .encabezado a img {
     height: 50px;
     transition: 0.1s ease-in-out;
+    margin-left: 25px;
 }
 
 .encabezado a img:hover {
@@ -33,21 +34,23 @@ body {
     background: linear-gradient(to right, #ff0033, #c91133, #D8D4D1);
     background-clip: text;
     font-size: 20px !important;
-    transition: 0.2s ease-in-out;
+    transition: 0.3s ease-in-out;
 }
 
 .Especial:hover {
     font-size: 22px !important;
+    background-clip: padding-box !important;
+    background-color: #8C0F26 !important;
+    color: #D8D4D1 !important;
 }
 
 .menu {
     display: flex;
     align-items: center;
-    margin-right: 10px;
 }
 
 .menu a {
-    margin-right: 10px;
+    margin-right: 40px;
     text-decoration: none;
     font-size: 18px;
     color: #D8D4D1;
@@ -55,9 +58,12 @@ body {
     transition: 0.3s ease-in-out;
 }
 
-.menu a:hover {
+.menu a:hover { 
     font-size: 20px;
     color: #8C0F26;
+    background-color: #D8D4D1;
+    padding: 5px;
+    border-radius: 5px;
 }
 
 .carousel-inner img {
@@ -167,7 +173,7 @@ body {
 }
 
 main {
-    margin: 85px 0px;
+    margin: 120px 0px;
 }
 
 .Formulario-Tarjetas {
@@ -217,11 +223,27 @@ footer {
     padding: 20px;
 }
 
+.item1 {
+    grid-area: item1;
+}
+.Especial {
+    grid-area: item2;
+}
+.item3 {
+    grid-area: item3;
+}
+.item4 {
+    grid-area: item4;
+}
+
 .menuFooter {
     width: 30%;
-    border-radius: 15px;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-areas: 
+    "item1 item2"
+    "item3 item4";
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,50px);
     align-items: center;
     gap: 15px;
 }
@@ -234,11 +256,15 @@ footer {
     color: #D8D4D1;
     font-family: sans-serif;
     transition: 0.3s ease-in-out;
+    background-color: #201F1D;
+    padding: 5px;
+    border-radius: 5px;
 }
 
 .menuFooter a:hover {
     font-size: 20px;
     color: #8C0F26;
+    background-color: #D8D4D1;
 }
 
 .info img {
@@ -322,17 +348,15 @@ footer {
 }
 
 .TarjetaInformativa {
-    margin: 40px auto;
     display: flex;
     justify-content: space-between;
-    height: 400px;
     width: 700px;
     background-color: #201F1D;
     border-radius: 15px;
 }
 
 .TarjetaInformativa div {
-    width: 68%;
+    width: 1500px;
     text-align: center;
     color: transparent;
     background: linear-gradient(to bottom, #ff0033, #ff0033, #D8D4D1);
@@ -359,7 +383,6 @@ footer {
     background-repeat: no-repeat;
     background-size: 235px;
     border: 5px solid #201F1D;
-    width: 32%;
     animation: galeria 45s ease-in-out infinite;
 }
 
@@ -409,4 +432,45 @@ footer {
     100% {
         background-image: url('../src/Fondos/Fondo1.jpg');
     }
+}
+
+.img1 {
+    grid-area: img1;
+}
+.img2 {
+    grid-area: img2;
+}
+.TarjetaInformativa {
+    grid-area: img3;
+}
+
+.GaleriaImg {
+    width: 100%;
+    height: 100%;
+    margin: 0px auto;
+    display: grid;
+    grid-template-areas: 
+    "img3 img1 img1"
+    "img3 img1 img1"
+    "img2 img2 img2"
+    "img2 img2 img2"
+    "img2 img2 img2";
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(4,200px);
+    gap: 15px;
+    padding: 0 3%;
+}
+
+.GaleriaImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    
+}
+
+.ImagenEspecialGalería {
+    object-fit: contain !important;
+    
 }
