@@ -1,7 +1,5 @@
 # Website Funko Pop Tematica Resident Evil
-- Colaboradores:
-    - Joaquín Paz (FrontEnd)
-    - Daniel Alessandro Cafferata (BackEnd)
+- Daniel Alessandro Cafferata (BackEnd & FrontEnd)
 - Curso 6°3
 - Grupo de Taller: 6.8
 - Materia: Labotatorio de Diseño Web Estatico
